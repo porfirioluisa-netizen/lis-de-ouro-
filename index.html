@@ -3,169 +3,416 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Escotismo - Sempre Alerta</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+    <title>Movimento Escoteiro</title>
 
-        body {
-            background-color: #f4f1e8;
-            color: #333;
-        }
+    <link rel="stylesheet" href="style.css">
 
-        header {
-            background: #1b5e20;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-        }
-
-        header h1 {
-            font-size: 42px;
-        }
-
-        nav {
-            background: #2e7d32;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 35px;
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        h2 {
-            color: #1b5e20;
-            margin-bottom: 15px;
-        }
-
-        .card {
-            background: white;
-            padding: 25px;
-            margin: 20px 0;
-            border-radius: 12px;
-            box-shadow: 0 4px 8px #0002;
-        }
-
-        ul {
-            margin-left: 25px;
-            line-height: 1.8;
-        }
-
-        .fundador {
-            display: flex;
-            gap: 20px;
-            align-items: center;
-        }
-
-        .fundador img {
-            width: 180px;
-            border-radius: 10px;
-        }
-
-        footer {
-            background: #1b5e20;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-
-        @media(max-width:700px) {
-            .fundador {
-                flex-direction: column;
-            }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header>
-    <h1>Escotismo</h1>
-    <p>"Sempre Alerta!" - Aprender, servir e transformar</p>
-</header>
+    <!-- CABEÇALHO -->
+    <header class="header">
 
-<nav>
-    <a href="#sobre">Sobre</a>
-    <a href="#fundador">Fundador</a>
-    <a href="#valores">Valores</a>
-    <a href="#atividades">Atividades</a>
-</nav>
-
-<section id="sobre">
-    <div class="card">
-        <h2>O que é o Escotismo?</h2>
-        <p>
-            O Escotismo é um movimento educativo para jovens que busca desenvolver
-            responsabilidade, liderança, respeito à natureza e espírito de equipe.
-            Por meio de atividades práticas, os escoteiros aprendem valores para a vida.
-        </p>
-    </div>
-</section>
-
-<section id="fundador">
-    <div class="card">
-        <h2>O Fundador do Escotismo</h2>
-
-        <div class="fundador">
+        <div class="logo">
+            <div class="logo-icon">⚜</div>
             <div>
-                <p>
-                    Robert Baden-Powell foi um militar britânico que criou o movimento
-                    escoteiro em 1907. Ele organizou o primeiro acampamento escoteiro
-                    experimental na Ilha de Brownsea, na Inglaterra.
-                </p>
-
-                <p>
-                    Seu objetivo era ensinar jovens a desenvolver autonomia,
-                    cooperação, disciplina e serviço ao próximo.
-                </p>
+                <span>Movimento</span>
+                <strong>Escoteiro</strong>
             </div>
         </div>
-    </div>
-</section>
 
-<section id="valores">
-    <div class="card">
-        <h2>Valores Escoteiros</h2>
+        <nav class="nav">
+            <a href="#inicio">Início</a>
+            <a href="#historia">História</a>
+            <a href="#fundador">Fundador</a>
+            <a href="#atualmente">Atualmente</a>
+        </nav>
 
-        <ul>
-            <li>Honra e responsabilidade</li>
-            <li>Respeito ao próximo</li>
-            <li>Amor à natureza</li>
-            <li>Trabalho em equipe</li>
-            <li>Serviço à comunidade</li>
-        </ul>
-    </div>
-</section>
+        <button class="menu-btn" id="menuBtn">☰</button>
 
-<section id="atividades">
-    <div class="card">
-        <h2>Atividades Escoteiras</h2>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <span class="tag">DESDE 1907</span>
+
+            <h1>
+                Sempre <span>Alerta!</span>
+            </h1>
+
+            <p>
+                Uma história de aventura, educação, amizade,
+                liderança e serviço que atravessa gerações.
+            </p>
+
+            <a href="#historia" class="btn">
+                Conheça nossa história
+            </a>
+
+        </div>
+
+        <div class="hero-symbol">
+            <div class="fleur">⚜</div>
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUÇÃO -->
+    <section class="intro">
+
+        <div class="section-title">
+            <span>UMA HISTÓRIA CENTENÁRIA</span>
+            <h2>O que é o Movimento Escoteiro?</h2>
+        </div>
 
         <p>
-            Os escoteiros participam de acampamentos, trilhas, jogos educativos,
-            projetos sociais, ações ambientais e atividades de sobrevivência.
+            O Movimento Escoteiro é um movimento educacional para jovens
+            que busca desenvolver autonomia, responsabilidade, liderança,
+            trabalho em equipe e cidadania por meio de atividades práticas,
+            convivência e contato com a natureza.
         </p>
-    </div>
-</section>
 
-<footer>
-    <p>© 2026 - Site sobre Escotismo | Sempre Alerta!</p>
-</footer>
+        <p>
+            Sua proposta é ajudar os jovens a se tornarem cidadãos ativos,
+            capazes de contribuir positivamente para suas comunidades e
+            para a construção de um mundo melhor.
+        </p>
+
+    </section>
+
+
+    <!-- NÚMEROS -->
+    <section class="numbers">
+
+        <div class="number-card">
+            <strong>1907</strong>
+            <span>Ano de fundação</span>
+        </div>
+
+        <div class="number-card">
+            <strong>60M+</strong>
+            <span>Jovens e voluntários</span>
+        </div>
+
+        <div class="number-card">
+            <strong>176</strong>
+            <span>Organizações nacionais</span>
+        </div>
+
+        <div class="number-card">
+            <strong>200+</strong>
+            <span>Países e territórios</span>
+        </div>
+
+    </section>
+
+
+    <!-- HISTÓRIA -->
+    <section class="history" id="historia">
+
+        <div class="section-title center">
+            <span>COMO TUDO COMEÇOU</span>
+            <h2>A história do Escotismo</h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-year">1907</div>
+
+                <div class="timeline-content">
+                    <h3>O primeiro acampamento</h3>
+
+                    <p>
+                        Robert Baden-Powell organizou um acampamento
+                        experimental na Ilha de Brownsea, na Inglaterra.
+                        Participaram 20 jovens de diferentes origens.
+                    </p>
+
+                    <button class="learn-more">
+                        Saiba mais
+                    </button>
+
+                    <div class="extra-text">
+                        Durante o acampamento, os jovens aprenderam
+                        técnicas de vida ao ar livre, trabalho em equipe,
+                        responsabilidade e convivência.
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-year">1908</div>
+
+                <div class="timeline-content">
+                    <h3>Scouting for Boys</h3>
+
+                    <p>
+                        Baden-Powell publicou o livro
+                        <em>Scouting for Boys</em>, que ajudou a espalhar
+                        as ideias do escotismo para outros jovens.
+                    </p>
+
+                    <button class="learn-more">
+                        Saiba mais
+                    </button>
+
+                    <div class="extra-text">
+                        O livro foi originalmente pensado como material
+                        educativo e rapidamente se tornou uma referência
+                        para o novo Movimento Escoteiro.
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="timeline-item">
+                <div class="timeline-year">1920</div>
+
+                <div class="timeline-content">
+                    <h3>Primeiro Jamboree Mundial</h3>
+
+                    <p>
+                        O primeiro Jamboree Mundial aconteceu em Londres,
+                        reunindo cerca de 8.000 escoteiros de 34 países.
+                    </p>
+
+                    <button class="learn-more">
+                        Saiba mais
+                    </button>
+
+                    <div class="extra-text">
+                        O evento demonstrou a dimensão internacional que
+                        o Movimento Escoteiro havia alcançado poucos anos
+                        depois de sua criação.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FUNDADOR -->
+    <section class="founder" id="fundador">
+
+        <div class="founder-image">
+            <div class="portrait">
+                ⚜
+            </div>
+        </div>
+
+        <div class="founder-content">
+
+            <span class="tag">O FUNDADOR</span>
+
+            <h2>Robert Baden-Powell</h2>
+
+            <h3>1857 — 1941</h3>
+
+            <p>
+                Robert Stephenson Smyth Baden-Powell foi um militar
+                britânico que ficou conhecido mundialmente como fundador
+                do Movimento Escoteiro.
+            </p>
+
+            <p>
+                A partir de suas experiências e de suas ideias sobre
+                educação e vida ao ar livre, Baden-Powell desenvolveu
+                uma proposta voltada aos jovens.
+            </p>
+
+            <blockquote>
+                “O verdadeiro modo de ser feliz é fazer os outros felizes.”
+            </blockquote>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMO SURGIU -->
+    <section class="how">
+
+        <div class="section-title center">
+            <span>AS IDEIAS POR TRÁS DO MOVIMENTO</span>
+            <h2>Como surgiu?</h2>
+        </div>
+
+        <div class="cards">
+
+            <article class="card">
+                <div class="card-icon">🏕️</div>
+                <h3>Vida ao ar livre</h3>
+                <p>
+                    Acampamentos e atividades na natureza são utilizados
+                    para desenvolver autonomia e habilidades práticas.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🤝</div>
+                <h3>Trabalho em equipe</h3>
+                <p>
+                    Os jovens aprendem a cooperar, respeitar diferenças
+                    e solucionar problemas em conjunto.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🧭</div>
+                <h3>Aprender fazendo</h3>
+                <p>
+                    O método escoteiro valoriza experiências práticas,
+                    desafios e aprendizado através da ação.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">❤️</div>
+                <h3>Serviço</h3>
+                <p>
+                    O escotismo incentiva os jovens a participar de ações
+                    positivas para suas comunidades.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ATUALIDADE -->
+    <section class="currently" id="atualmente">
+
+        <div class="currently-content">
+
+            <span class="tag">O ESCOTISMO HOJE</span>
+
+            <h2>Um movimento que continua crescendo</h2>
+
+            <p>
+                Mais de um século depois de seu surgimento, o Movimento
+                Escoteiro continua presente em praticamente todas as
+                regiões do mundo.
+            </p>
+
+            <p>
+                Atualmente, a Organização Mundial do Movimento Escoteiro
+                informa que existem mais de 60 milhões de jovens e
+                voluntários envolvidos no movimento, distribuídos por
+                176 organizações escoteiras nacionais.
+            </p>
+
+            <div class="current-stats">
+
+                <div>
+                    <strong>60M+</strong>
+                    <span>participantes</span>
+                </div>
+
+                <div>
+                    <strong>176</strong>
+                    <span>organizações nacionais</span>
+                </div>
+
+                <div>
+                    <strong>1M+</strong>
+                    <span>grupos locais</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VALORES -->
+    <section class="values">
+
+        <div class="section-title center">
+            <span>PRINCÍPIOS</span>
+            <h2>Valores do Escotismo</h2>
+        </div>
+
+        <div class="values-grid">
+
+            <div>
+                <span>01</span>
+                <h3>Responsabilidade</h3>
+                <p>
+                    Desenvolver autonomia e responsabilidade pelas
+                    próprias escolhas e atitudes.
+                </p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <h3>Cidadania</h3>
+                <p>
+                    Participar ativamente da comunidade e contribuir
+                    para um mundo melhor.
+                </p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <h3>Respeito</h3>
+                <p>
+                    Valorizar as pessoas, as diferenças, a natureza
+                    e a convivência.
+                </p>
+            </div>
+
+            <div>
+                <span>04</span>
+                <h3>Liderança</h3>
+                <p>
+                    Desenvolver iniciativa, cooperação e capacidade
+                    de ajudar outras pessoas.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="footer-logo">
+            ⚜ Movimento Escoteiro
+        </div>
+
+        <p>
+            Uma história de mais de um século de aventura,
+            educação e serviço.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026 - Site educativo sobre o Movimento Escoteiro
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
